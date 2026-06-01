@@ -1,0 +1,4 @@
+npm create vite@latest pitlane-app -- --template react
+cd pitlane-app
+npm install
+npm run dev
